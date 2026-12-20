@@ -1,1 +1,1 @@
-# Repository for final project
+# Final project: Emotion Detection Application
